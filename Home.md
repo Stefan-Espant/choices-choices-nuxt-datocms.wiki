@@ -1,5 +1,5 @@
 * [Analyseren 🔭](./1.-Analyseren-%F0%9F%94%AD)
 * [Ontwerpen 🎨](./2.-Ontwerpen-%F0%9F%8E%A8)
-* [Bouwen 🏗](./3.-Bouwen-)
+* [Bouwen 🏗](./3.-Bouwen-%F0%9F%8F%97)
 * [Integreren ⚙️](./4.-Integreren-)
 * [Testen 📊](./5.-Testen-)
