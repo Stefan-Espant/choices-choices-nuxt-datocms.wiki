@@ -1,4 +1,4 @@
-* [Analyseren 🔭](./Analyseren 🔭)
+* [Analyseren 🔭](./analyseren)
 * [Ontwerpen 🎨]()
 * [Bouwen 🏗]()
 * [Integreren ⚙️]()
